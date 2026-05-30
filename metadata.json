@@ -1,0 +1,6 @@
+{
+  "name": "万能之书",
+  "description": "高级极简情感互助 App。闭上眼睛，向万能之书倾诉您的疑惑与烦恼，获取静心的哲思与情感启恩。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
